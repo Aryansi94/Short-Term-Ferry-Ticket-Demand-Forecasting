@@ -1,0 +1,9 @@
+Forecast_Origin,Target_Timestamp,Target,Forecast_Horizon,Predicted_Count,Raw_Prediction,Model
+2025-12-21 19:30:00,2025-12-21 19:45:00,Target_Sales_15min,15min,8,7.557701361687207,Target_Sales_15min_Gradient_Boosting.joblib
+2025-12-21 19:30:00,2025-12-21 20:00:00,Target_Sales_30min,30min,3,3.277443389101327,Target_Sales_30min_Random_Forest.joblib
+2025-12-21 19:30:00,2025-12-21 20:30:00,Target_Sales_1hour,1hour,4,4.351186547803439,Target_Sales_1hour_Random_Forest.joblib
+2025-12-21 19:30:00,2025-12-21 21:30:00,Target_Sales_2hours,2hours,3,3.0724050406639627,Target_Sales_2hours_Random_Forest.joblib
+2025-12-21 19:30:00,2025-12-21 19:45:00,Target_Redemptions_15min,15min,5,4.699269308536692,Target_Redemptions_15min_Random_Forest.joblib
+2025-12-21 19:30:00,2025-12-21 20:00:00,Target_Redemptions_30min,30min,3,3.182089667512824,Target_Redemptions_30min_Random_Forest.joblib
+2025-12-21 19:30:00,2025-12-21 20:30:00,Target_Redemptions_1hour,1hour,6,6.171875948673331,Target_Redemptions_1hour_Random_Forest.joblib
+2025-12-21 19:30:00,2025-12-21 21:30:00,Target_Redemptions_2hours,2hours,5,4.960173335563607,Target_Redemptions_2hours_Random_Forest.joblib

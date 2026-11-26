@@ -1,0 +1,13 @@
+Metric,Value
+Total Records,261538
+Total Columns,4
+Invalid Timestamps,0
+Duplicate Rows,0
+Duplicate Timestamps,0
+Missing Cell Values,0
+Negative Sales Counts,0
+Negative Redemption Counts,0
+Time Gaps Greater Than 15 Minutes,25275
+Estimated Missing 15-Minute Intervals,111651
+Starting Timestamp,2015-05-01 13:30:00
+Ending Timestamp,2025-12-21 22:30:00
